@@ -1,0 +1,456 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="5dp"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+
+    <ImageView
+        android:layout_width="30dp"
+        android:layout_height="30dp"
+        android:id="@+id/imageViewHeart"
+        android:src="@drawable/heart"
+        app:layout_constraintLeft_toLeftOf="@id/textViewProductName"
+        app:layout_constraintTop_toTopOf="@id/textViewProductName"
+        android:layout_marginLeft="240dp"
+        android:layout_marginTop="5dp"/>
+
+    <ImageView
+        android:layout_width="30dp"
+        android:layout_height="30dp"
+        android:id="@+id/imageViewShare"
+        android:src="@drawable/share"
+        app:layout_constraintLeft_toLeftOf="@id/textViewProductName"
+        app:layout_constraintTop_toTopOf="@id/textViewProductName"
+        android:layout_marginLeft="280dp"
+        android:layout_marginTop="5dp"/>
+
+    <ImageView
+        android:layout_width="30dp"
+        android:layout_height="30dp"
+        android:id="@+id/imageViewShopping"
+        android:src="@drawable/shopping"
+        app:layout_constraintLeft_toLeftOf="@id/textViewProductName"
+        app:layout_constraintTop_toTopOf="@id/textViewProductName"
+        android:layout_marginLeft="320dp"
+        android:layout_marginTop="5dp"/>
+
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/imageViewProduct"
+        android:layout_width="match_parent"
+        android:layout_height="300dp"
+        android:src="@mipmap/ic_launcher"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/textViewProductName" />
+
+    <TextView
+        android:id="@+id/textViewProductName"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="28dp"
+        android:padding="8dp"
+        android:text="Product Name"
+        android:textAppearance="?android:textAppearanceMedium"
+        android:textColor="@android:color/black"
+        android:textStyle="bold"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <TextView
+        android:id="@+id/txtCollections"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:padding="5dp"
+        android:text="txtCollections"
+        android:textColor="@color/black"
+        android:textSize="20sp"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/txtBrand" />
+
+    <HorizontalScrollView
+        android:id="@+id/horizontalScrollView"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:scrollbars="none"
+        app:layout_constraintHorizontal_bias="1.0"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/imageViewProduct">
+
+        <LinearLayout
+            android:id="@+id/imageIndicatorLayout"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal">
+
+            <!-- 30 Dots -->
+            <TextView
+                android:id="@+id/image1"
+                style="@style/DotStyle" />
+
+            <TextView
+                android:id="@+id/image2"
+                style="@style/DotStyle" />
+
+            <TextView
+                android:id="@+id/image3"
+                style="@style/DotStyle" />
+
+            <TextView
+                android:id="@+id/image4"
+                style="@style/DotStyle" />
+
+            <TextView
+                android:id="@+id/image5"
+                style="@style/DotStyle" />
+
+            <TextView
+                android:id="@+id/image6"
+                style="@style/DotStyle" />
+
+            <TextView
+                android:id="@+id/image7"
+                style="@style/DotStyle" />
+
+            <TextView
+                android:id="@+id/image8"
+                style="@style/DotStyle" />
+
+            <TextView
+                android:id="@+id/image9"
+                style="@style/DotStyle" />
+
+            <TextView
+                android:id="@+id/image10"
+                style="@style/DotStyle" />
+
+            <TextView
+                android:id="@+id/image11"
+                style="@style/DotStyle" />
+
+            <TextView
+                android:id="@+id/image12"
+                style="@style/DotStyle" />
+
+            <TextView
+                android:id="@+id/image13"
+                style="@style/DotStyle" />
+
+            <TextView
+                android:id="@+id/image14"
+                style="@style/DotStyle" />
+
+            <TextView
+                android:id="@+id/image15"
+                style="@style/DotStyle" />
+
+            <TextView
+                android:id="@+id/image16"
+                style="@style/DotStyle" />
+
+            <TextView
+                android:id="@+id/image17"
+                style="@style/DotStyle" />
+
+            <TextView
+                android:id="@+id/image18"
+                style="@style/DotStyle" />
+
+            <TextView
+                android:id="@+id/image19"
+                style="@style/DotStyle" />
+
+            <TextView
+                android:id="@+id/image20"
+                style="@style/DotStyle" />
+
+        </LinearLayout>
+    </HorizontalScrollView>
+
+    <TextView
+        android:id="@+id/txtBrand"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        app:layout_constraintLeft_toLeftOf="parent"
+        android:text="txtBrand"
+        android:layout_marginTop="30dp"
+        android:textColor="@color/black"
+        android:textSize="25sp"
+        android:textStyle="bold"
+        android:padding="5dp"
+        app:layout_constraintTop_toBottomOf="@id/imageViewProduct"/>
+    <TextView
+        android:id="@+id/txtPrice"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        app:layout_constraintRight_toRightOf="parent"
+        android:text="txtPrice"
+        android:layout_marginTop="30dp"
+        android:textColor="@color/black"
+        android:textSize="25sp"
+        android:padding="5dp"
+        android:layout_marginRight="60dp"
+        app:layout_constraintTop_toBottomOf="@id/imageViewProduct"/>
+    <TextView
+        android:id="@+id/txtPric"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="KWD"
+        android:layout_marginTop="30dp"
+        android:textColor="@color/black"
+        android:textSize="25sp"
+        android:padding="5dp"
+        app:layout_constraintTop_toBottomOf="@id/imageViewProduct"
+        app:layout_constraintLeft_toRightOf="@id/txtPrice"/>
+
+    <TextView
+        android:id="@+id/txtSku"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="SKU"
+        android:layout_marginTop="30dp"
+        android:textColor="@color/black"
+        android:padding="5dp"
+        app:layout_constraintTop_toBottomOf="@id/txtBrand"
+        app:layout_constraintLeft_toLeftOf="parent"/>
+    <TextView
+        android:id="@+id/txtSku1"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="SKU"
+        android:textColor="@color/black"
+        android:padding="5dp"
+        app:layout_constraintTop_toTopOf="@id/txtSku"
+        app:layout_constraintLeft_toRightOf="@id/txtSku"/>
+    <TextView
+        android:id="@+id/txtColour"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Colour:"
+        android:textColor="@color/black"
+        android:padding="5dp"
+        app:layout_constraintTop_toBottomOf="@id/txtSku1"
+        app:layout_constraintLeft_toLeftOf="parent"/>
+    <com.google.android.material.imageview.ShapeableImageView
+        android:id="@+id/imageViewColour"
+        android:layout_width="50dp"
+        android:layout_height="50dp"
+        android:scaleType="centerCrop"
+        app:strokeColor="@android:color/black"
+        android:src="@drawable/group"
+        app:shapeAppearanceOverlay="@style/CircularImageView"
+
+        android:layout_marginStart="20dp"
+        android:padding="5dp"
+        app:layout_constraintTop_toBottomOf="@id/txtColour"
+        app:layout_constraintStart_toStartOf="parent" />
+
+    <com.google.android.material.imageview.ShapeableImageView
+        app:shapeAppearanceOverlay="@style/CircularImageView"
+        android:scaleType="centerCrop"
+        android:id="@+id/imageViewColour1"
+        android:layout_width="50dp"
+        android:layout_height="50dp"
+        app:strokeColor="@android:color/black"
+        android:background="@drawable/circular_background"
+        android:src="@drawable/group"
+        app:layout_constraintTop_toTopOf="@id/imageViewColour"
+        android:padding="5dp"
+        android:layout_marginLeft="2dp"
+        app:layout_constraintLeft_toRightOf="@id/imageViewColour" />
+    <com.google.android.material.imageview.ShapeableImageView
+        app:shapeAppearanceOverlay="@style/CircularImageView"
+        android:scaleType="centerCrop"
+        android:id="@+id/imageViewColour2"
+        android:layout_width="50dp"
+        app:strokeColor="@android:color/black"
+        android:layout_height="50dp"
+        android:background="@drawable/circular_background"
+        android:src="@drawable/group"
+        app:layout_constraintTop_toTopOf="@id/imageViewColour1"
+        android:padding="5dp"
+        android:layout_marginLeft="2dp"
+        app:layout_constraintLeft_toRightOf="@id/imageViewColour1" />
+    <com.google.android.material.imageview.ShapeableImageView
+        app:shapeAppearanceOverlay="@style/CircularImageView"
+        android:scaleType="centerCrop"
+        android:id="@+id/imageViewColour3"
+        android:layout_width="50dp"
+        android:layout_height="50dp"
+        app:strokeColor="@android:color/black"
+        android:background="@drawable/circular_background"
+        android:src="@drawable/group"
+        app:layout_constraintTop_toTopOf="@id/imageViewColour2"
+        android:padding="5dp"
+        app:layout_constraintLeft_toRightOf="@id/imageViewColour2" />
+    <com.google.android.material.imageview.ShapeableImageView
+        app:shapeAppearanceOverlay="@style/CircularImageView"
+        android:scaleType="centerCrop"
+        android:id="@+id/imageViewColour4"
+        android:layout_width="50dp"
+        android:layout_height="50dp"
+        app:strokeColor="@android:color/black"
+        android:background="@drawable/circular_background"
+        android:src="@drawable/group"
+        app:layout_constraintTop_toTopOf="@id/imageViewColour3"
+        android:padding="5dp"
+        android:layout_marginLeft="2dp"
+        app:layout_constraintLeft_toRightOf="@id/imageViewColour3" />
+    <com.google.android.material.imageview.ShapeableImageView
+        app:shapeAppearanceOverlay="@style/CircularImageView"
+        android:scaleType="centerCrop"
+        android:id="@+id/imageViewColour5"
+        android:layout_width="50dp"
+        android:layout_height="50dp"
+        android:background="@drawable/circular_background"
+        android:src="@drawable/group"
+        app:layout_constraintTop_toTopOf="@id/imageViewColour4"
+        android:padding="5dp"
+        app:strokeColor="@android:color/black"
+        android:layout_marginLeft="2dp"
+        app:layout_constraintLeft_toRightOf="@id/imageViewColour4" />
+    <com.google.android.material.imageview.ShapeableImageView
+        app:shapeAppearanceOverlay="@style/CircularImageView"
+        android:scaleType="centerCrop"
+        android:id="@+id/imageViewColour6"
+        android:layout_width="50dp"
+        android:layout_height="50dp"
+        android:background="@drawable/circular_background"
+        android:src="@drawable/group"
+        app:strokeColor="@android:color/black"
+        app:layout_constraintTop_toTopOf="@id/imageViewColour5"
+        android:padding="5dp"
+        android:layout_marginLeft="2dp"
+        app:layout_constraintLeft_toRightOf="@id/imageViewColour5" />
+
+    <TextView
+        android:id="@+id/finalPrice3"
+        android:layout_width="400dp"
+        android:layout_height="80dp"
+        android:layout_marginTop="25dp"
+        android:background="@drawable/bordered_text_background"
+        android:padding="5dp"
+        android:text="\nor 4 interest-free payments"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/imageViewColour6"
+        app:layout_constraintVertical_bias="0.0" />
+
+    <TextView
+        android:id="@+id/finalPrice"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="or"
+        app:layout_constraintLeft_toLeftOf="parent"
+        android:layout_marginTop="60dp"
+        android:padding="5dp"
+        android:textStyle="bold"
+        app:layout_constraintTop_toBottomOf="@id/imageViewColour6" />
+    <TextView
+        android:id="@+id/finalPrice1"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="KWD"
+        android:padding="5dp"
+        android:textStyle="bold"
+        app:layout_constraintLeft_toRightOf="@id/finalPrice"
+        app:layout_constraintTop_toTopOf="@id/finalPrice" />
+    <TextView
+        android:id="@+id/learnMore"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="learn More"
+        android:padding="5dp"
+        android:textStyle="bold"
+        app:layout_constraintLeft_toRightOf="@id/finalPrice1"
+        app:layout_constraintTop_toTopOf="@id/finalPrice1" />
+    <TextView
+        android:id="@+id/finalPrice2"
+        android:layout_width="100dp"
+        android:layout_height="40dp"
+        android:text="tabby"
+        android:padding="5dp"
+        android:textStyle="bold"
+        android:textSize="25sp"
+        android:background="#90EE90"
+        android:layout_marginLeft="200dp"
+        app:layout_constraintLeft_toRightOf="@id/finalPrice"
+        app:layout_constraintTop_toTopOf="@id/finalPrice"
+        android:gravity="center"/>
+
+    <TextView
+        android:id="@+id/txtQuantity"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Quantity"
+        android:padding="5dp"
+        android:textStyle="bold"
+        android:textSize="25sp"
+        app:layout_constraintTop_toBottomOf="@id/finalPrice3"
+        app:layout_constraintLeft_toLeftOf="parent"/>
+    <TextView
+        android:id="@+id/txtminus"
+        android:layout_width="50dp"
+        android:layout_height="50dp"
+        android:text="-"
+        android:padding="5dp"
+        android:textStyle="bold"
+        android:textSize="25sp"
+        android:gravity="center"
+        android:textColor="@color/white"
+        app:layout_constraintTop_toBottomOf="@id/txtQuantity"
+        android:background="@drawable/solid_background"
+        app:layout_constraintLeft_toLeftOf="parent"/>
+    <TextView
+        android:id="@+id/txtproduct"
+        android:layout_width="50dp"
+        android:layout_height="50dp"
+        android:text="1"
+        android:padding="5dp"
+        android:textStyle="bold"
+        android:textSize="25sp"
+        android:gravity="center"
+        android:layout_marginLeft="10dp"
+        app:layout_constraintTop_toTopOf="@id/txtminus"
+        android:background="@drawable/bordered_text_background"
+        app:layout_constraintLeft_toRightOf="@id/txtminus"/>
+    <TextView
+        android:id="@+id/txtPlus"
+        android:layout_width="50dp"
+        android:layout_height="50dp"
+        android:text="+"
+        android:padding="5dp"
+        android:textStyle="bold"
+        android:textSize="25sp"
+        android:gravity="center"
+        android:layout_marginLeft="10dp"
+        android:textColor="@color/white"
+        app:layout_constraintTop_toTopOf="@id/txtproduct"
+        android:background="#000000"
+        app:layout_constraintLeft_toRightOf="@id/txtproduct"/>
+    <TextView
+        android:id="@+id/txtProductInformation"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="PRODUCT INFORMATION"
+        android:padding="5dp"
+        android:textStyle="bold"
+        android:textSize="25sp"
+        android:layout_marginTop="20dp"
+        app:layout_constraintTop_toBottomOf="@id/txtminus"
+        app:layout_constraintLeft_toLeftOf="parent"/>
+    <TextView
+        android:id="@+id/txtProductInformation1"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="PRODUCT INFORMATION"
+        android:padding="5dp"
+        android:layout_marginTop="20dp"
+        app:layout_constraintTop_toBottomOf="@id/txtProductInformation"
+        app:layout_constraintLeft_toLeftOf="parent"/>
+
+</androidx.constraintlayout.widget.ConstraintLayout>
+
